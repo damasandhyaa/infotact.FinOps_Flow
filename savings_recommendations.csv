@@ -1,0 +1,7 @@
+action,est_savings_usd,rationale
+Savings Plans / Reserved Instances for steady EC2 prod,36021.90055,Steady-state compute typically gets 20-30% discount with 1-yr commitment (25% assumed).
+Schedule dev/staging shutdown on weekends,35680.44942000001,Non-prod environments cost nearly the same on weekends as weekdays; auto-stop saves ~90%.
+Auto-stop non-prod outside working hours,18613.307034999998,Estimated 10% of non-prod spend (nights) via instance schedulers.
+S3 lifecycle rules (Intelligent-Tiering / Glacier),11181.67776,Move cold objects to cheaper tiers (20% assumed).
+Review anomaly root causes,3257.9083999999993,One-off spikes that should be prevented with budget alerts.
+Enforce team tagging policy,0.0,"$102,470 of spend cannot be charged back to a team."
