@@ -1,0 +1,13 @@
+Date,UsageDate,BillingAccountName,SubscriptionId,PublisherName,ConsumedService,MeterName,ResourceId,ResourceLocation,ChargeType,CostInBillingCurrency,EffectivePrice,Quantity,BillingCurrency,Tag_environment,Tag_team
+2026-11-01,2026-11-01,Contoso-Prod,sub-az-001,Microsoft.Compute,Virtual Machines,Standard_D2s_v5,vm-checkout-01,eastus,Usage,0.12,0.12,1,USD,prod,Payments
+2026-11-01,2026-11-01,Contoso-Prod,sub-az-001,Microsoft.Storage,Storage,Hot LRS Capacity,stlogs01,eastus,Usage,0.031,0.031,10,USD,prod,Platform
+2026-11-02,2026-11-02,Contoso-Prod,sub-az-002,Microsoft.Sql,SQL Database,General Purpose,sql-orders,centralindia,Usage,0.19,0.19,1,USD,prod,Payments
+2026-11-02,2026-11-02,Contoso-Dev,sub-az-003,Microsoft.Compute,Virtual Machines,Standard_B2s,vm-test-01,centralindia,Usage,0.041,0.041,1,USD,dev,Search
+2026-11-03,2026-11-03,Contoso-Prod,sub-az-001,Microsoft.Network,Bandwidth,Data Transfer Out,egress-01,eastus,Usage,0.087,0.087,5,USD,prod,Growth
+2026-11-03,2026-11-03,Contoso-Prod,sub-az-002,Microsoft.ContainerService,Azure Kubernetes Service,Standard Cluster Management,aks-prod,centralindia,Usage,0.10,0.10,1,USD,prod,Platform
+2026-11-04,2026-11-04,Contoso-Prod,sub-az-001,Microsoft.Synapse,Analytics,Compute Hours,synapse-01,eastus,Usage,0.68,0.68,1,USD,prod,Data
+2026-11-04,2026-11-04,Contoso-Dev,sub-az-003,Microsoft.Storage,Storage,Cool LRS Capacity,stbackup01,centralindia,Usage,0.024,0.024,20,USD,dev,Platform
+2026-11-05,2026-11-05,Contoso-Prod,sub-az-001,Microsoft.Compute,Virtual Machines,Standard_D2s_v5,vm-search-01,eastus,Usage,0.24,0.24,2,USD,prod,Search
+2026-11-05,2026-11-05,Contoso-Prod,sub-az-002,Microsoft.Sql,SQL Database,General Purpose,sql-catalog,centralindia,Usage,0.19,0.19,1,USD,staging,Mobile
+2026-11-06,2026-11-06,Contoso-Prod,sub-az-001,Microsoft.Compute,Virtual Machines,Standard_D2s_v5,vm-notify-01,eastus,Usage,0.12,0.12,1,USD,prod,Growth
+2026-11-06,2026-11-06,Contoso-Prod,sub-az-002,Microsoft.Storage,Storage,Hot LRS Capacity,stassets01,centralindia,Usage,0.052,0.052,16,USD,prod,Mobile

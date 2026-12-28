@@ -1,0 +1,13 @@
+lineItem/UsageStartDate,lineItem/UsageEndDate,lineItem/UsageAccountId,lineItem/ProductCode,lineItem/UsageType,lineItem/ResourceId,product/region,product/servicecode,lineItem/LineItemType,lineItem/UnblendedCost,lineItem/BlendedCost,lineItem/UsageAmount,lineItem/CurrencyCode,resourceTags/user:environment,resourceTags/user:team
+2026-11-01T00:00:00Z,2026-11-01T01:00:00Z,111122223333,AmazonEC2,BoxUsage:m7i.large,i-0aws001,us-east-1,Compute,Usage,0.096,0.096,1,USD,prod,Payments
+2026-11-01T00:00:00Z,2026-11-01T01:00:00Z,111122223333,AmazonS3,TimedStorage-ByteHrs,bucket-logs,us-east-1,Storage,Usage,0.023,0.023,10,USD,prod,Platform
+2026-11-01T01:00:00Z,2026-11-01T02:00:00Z,444455556666,AmazonRDS,InstanceUsage:db.t3.medium,db-orders,ap-south-1,Database,Usage,0.082,0.082,1,USD,prod,Payments
+2026-11-02T00:00:00Z,2026-11-02T01:00:00Z,111122223333,AWSLambda,Lambda-GB-Second,fn-checkout,us-east-1,Compute,Usage,0.014,0.014,500,USD,prod,Payments
+2026-11-02T00:00:00Z,2026-11-02T01:00:00Z,444455556666,AmazonEC2,BoxUsage:m7i.large,i-0aws002,us-east-2,Compute,Usage,0.096,0.096,1,USD,staging,Search
+2026-11-03T00:00:00Z,2026-11-03T01:00:00Z,111122223333,AmazonCloudFront,DataTransfer-Out-Bytes,cdn-assets,global,Networking,Usage,0.085,0.085,5,USD,prod,Growth
+2026-11-03T00:00:00Z,2026-11-03T01:00:00Z,444455556666,AmazonEKS,EKS-Hours:perCluster,cluster-prod,ap-south-1,Compute,Usage,0.100,0.100,1,USD,prod,Platform
+2026-11-04T00:00:00Z,2026-11-04T01:00:00Z,111122223333,AmazonRedshift,Redshift:ra3.xlplus,warehouse-1,us-east-1,Analytics,Usage,0.750,0.750,1,USD,prod,Data
+2026-11-04T00:00:00Z,2026-11-04T01:00:00Z,444455556666,AmazonS3,TimedStorage-ByteHrs,bucket-backup,ap-south-1,Storage,Usage,0.046,0.046,20,USD,dev,Platform
+2026-11-05T00:00:00Z,2026-11-05T01:00:00Z,111122223333,AmazonEC2,BoxUsage:m7i.large,i-0aws003,us-east-1,Compute,Usage,0.192,0.192,2,USD,prod,Search
+2026-11-05T00:00:00Z,2026-11-05T01:00:00Z,444455556666,AmazonRDS,InstanceUsage:db.t3.medium,db-catalog,ap-south-1,Database,Usage,0.082,0.082,1,USD,staging,Mobile
+2026-11-06T00:00:00Z,2026-11-06T01:00:00Z,111122223333,AWSLambda,Lambda-GB-Second,fn-notify,us-east-1,Compute,Usage,0.028,0.028,1000,USD,prod,Growth
