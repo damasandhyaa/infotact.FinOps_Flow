@@ -1,0 +1,2 @@
+python -c "import pandas as pd; df=pd.read_csv('outputs/clean_billing.csv'); print(df['ProviderName'].value_counts()); print('Total rows:',len(df))"ProviderName,TotalCost,TotalRecords
+Azure,1.875,12
