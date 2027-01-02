@@ -1,0 +1,6 @@
+ServiceName,TotalCost
+AmazonRedshift,0.75
+Analytics,0.68
+Virtual Machines,0.521
+AmazonEC2,0.384
+SQL Database,0.38

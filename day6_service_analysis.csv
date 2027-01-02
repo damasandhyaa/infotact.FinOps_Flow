@@ -1,0 +1,14 @@
+ProviderName,ServiceName,TotalCost,TotalRecords
+AWS,AmazonRedshift,0.75,1
+Azure,Analytics,0.68,1
+Azure,Virtual Machines,0.521,4
+AWS,AmazonEC2,0.384,3
+Azure,SQL Database,0.38,2
+AWS,AmazonRDS,0.164,2
+Azure,Storage,0.107,3
+Azure,Azure Kubernetes Service,0.1,1
+AWS,AmazonEKS,0.1,1
+Azure,Bandwidth,0.087,1
+AWS,AmazonCloudFront,0.085,1
+AWS,AmazonS3,0.069,2
+AWS,AWSLambda,0.042,2
